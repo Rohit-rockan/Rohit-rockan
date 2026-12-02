@@ -48,7 +48,6 @@ I'm a student at **Dr B R Ambedkar National Institute of Technology, Jalandhar**
 
 <!-- AUTO:ACTIVITY:START -->
 - Nov 6, 2026: starred [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search).
-- Nov 1, 2026: starred [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer).
 <!-- AUTO:ACTIVITY:END -->
 
 </details>
